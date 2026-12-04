@@ -55,7 +55,7 @@
 
 A course management system built with Flask, MySQL, SQLAlchemy, and Bootstrap. It supports administrator, teacher, and student roles, including course management, enrollment, grade management, scheduling, and data export.
 
-### 启智虚拟仿真实验平台 · Kaizhi Virtual Experiment Platform
+### [启智虚拟仿真实验平台 · Kaizhi Virtual Experiment Platform](https://github.com/qizhiProject/qizhi)
 
 参与面向小学科学教育的虚拟仿真实验平台开发，负责 H5 仿真实验开发、需求对齐与功能测试。平台已在武汉地区学校投入使用，并与坦桑尼亚方面开展国际合作，2027 年进入当地学校。
 
