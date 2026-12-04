@@ -61,7 +61,7 @@ A course management system built with Flask, MySQL, SQLAlchemy, and Bootstrap. I
 
 Contributed to a virtual experiment platform for primary school science education. Worked on H5 simulation experiments, requirement alignment, and functional testing. The platform is used in schools in Wuhan and is involved in international cooperation with Tanzania, entering local schools in 2027.
 
-### Python 贪吃蛇 · Python Snake Game
+### [Python 贪吃蛇 · Python Snake Game](https://github.com/Orion-Wong2005/pygame-snake)
 
 使用 Python 和 Pygame 开发的模块化桌面游戏，包含状态机、配置驱动的难度系统、道具系统与本地排行榜。
 
