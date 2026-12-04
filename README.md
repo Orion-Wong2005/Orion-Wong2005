@@ -2,9 +2,9 @@
 
 ## 关于我 · About Me
 
-🇨🇳 我是华中师范大学软件工程专业本科生，ACM/ICPC 校队成员，主要关注 C++、算法、软件工程、后端开发与基础设施运维。
+🇨🇳 我是华中师范大学软件工程专业本科生，ACM/ICPC 校队成员，主要关注 C++、Python、算法、软件工程、后端开发与基础设施运维。
 
-🇬🇧 I'm a Software Engineering undergraduate at Central China Normal University, a member of the ACM/ICPC team, and interested in C++, algorithms, software engineering, backend development, and infrastructure operations.
+🇬🇧 I'm a Software Engineering undergraduate at Central China Normal University, a member of the ACM/ICPC team, and interested in C++, Python, algorithms, software engineering, backend development, and infrastructure operations.
 
 - 🇨🇳 CCNU 软件工程本科生
 - 🇬🇧 Software Engineering undergraduate at CCNU
