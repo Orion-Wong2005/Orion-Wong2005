@@ -89,11 +89,19 @@ A modular desktop game built with Python and Pygame, featuring a state machine, 
 
 ## 荣誉 · Awards
 
-- **CCPC 中国大学生程序设计竞赛全国邀请赛（秦皇岛）· 银奖**
-- **CCPC 中国大学生程序设计竞赛全国邀请赛（贵州）· 铜奖**
+<details>
+<summary>🥈 2026 年 CCPC 全国邀请赛（秦皇岛）银奖 · 2026 CCPC National Invitational, Qinhuangdao — Silver Award</summary>
 
-- **CCPC National Invitational Contest, Qinhuangdao · Silver Award**
-- **CCPC National Invitational Contest, Guizhou · Bronze Award**
+![2026 年秦皇岛银奖证书](assets/certificates/2026-ccpc-qinhuangdao-silver.jpg)
+
+</details>
+
+<details>
+<summary>🥉 2026 年 CCPC 全国邀请赛（贵州）铜奖 · 2026 CCPC National Invitational, Guizhou — Bronze Award</summary>
+
+![2026 年贵州铜奖证书](assets/certificates/2026-ccpc-guizhou-bronze.jpg)
+
+</details>
 
 ## 联系方式 · Contact
 
